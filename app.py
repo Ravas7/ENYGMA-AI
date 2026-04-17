@@ -39,7 +39,7 @@ def avaliar_resposta_ia(pergunta, resposta_correta, resposta_usuario):
     except Exception as e:
         return {"correta": False, "feedback": f"Erro de comunicação com a IA: {e}"}
 
-PONTOS_INICIAIS = {"Fácil": 5000, "Médio": 10000, "Difícil": 15000}
+PONTOS_INICIAIS = {"Fácil": 2500, "Médio": 5000, "Difícil": 7500}
 PENALIDADE_ERRO = -1000
 PENALIDADES_DICA = [0, -1000, -2000, -3000]
 
