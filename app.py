@@ -4,9 +4,10 @@ import json
 from supabase import create_client, Client
 
 
-SUPABASE_URL = "SUA_URL_DO_SUPABASE_AQUI"
-SUPABASE_KEY = "SUA_CHAVE_ANON_DO_SUPABASE_AQUI"
-OPENROUTER_API_KEY = "SUA_CHAVE_DO_OPENROUTER_AQUI"
+
+SUPABASE_URL = st.secrets["SUPABASE_URL"]
+SUPABASE_KEY = st.secrets["SUPABASE_KEY"]
+OPENROUTER_API_KEY = st.secrets["OPENROUTER_API_KEY"]
 
 
 supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
